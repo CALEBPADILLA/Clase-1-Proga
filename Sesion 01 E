@@ -1,0 +1,29 @@
+#include <iostream>
+#include <string>
+// #include <locale.h> esto es por si quisieramos ponerle tildes al texto
+using namespace std;
+
+int main() {
+    string nombreCompleto;
+    string carrera;
+    int carnet;
+
+    cout << "Nombre_completo: ";
+    //cin >> nombreCompleto;
+    // getline(cin, nombre); es necesario puesto que cin no acepta espacios
+    getline(cin, nombreCompleto);
+
+
+
+    cout << "Carrera: ";
+    //cin >> carrera;
+    getline(cin, carrera);
+
+
+    cout << "Carnet: ";
+    cin >> carnet;
+
+    cout << "Hola" << nombreCompleto << ", estudias " << carrera << " y su carnet es " << carnet << endl;
+    return 0;
+}
+
