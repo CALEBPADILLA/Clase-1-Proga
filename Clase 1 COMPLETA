@@ -1,0 +1,114 @@
+//                    Parte 1 de la clase
+
+/* #include <iostream>
+//include incluye librerias; se utiliza std
+using namespace std;
+
+// EIY400 — Introducción a la Programación
+// Sesión 01: Presentación e introducción a C++
+//
+// Abrir esta carpeta en CLion (File > Open) y construir el target EIY400_Sesion_01.
+// Compile manual: g++ -std=c++17 -Wall main.cpp -o programa
+
+
+// Main es el punto de partida
+int main() {
+    cout << "EIY400 | Sesion_01 lista." << endl;
+    cout << "Tema: Presentación e introducción a C++" << endl;
+    cout << "Hola mundo" << endl;
+}
+
+*/
+// endl es end line, termina la linea
+
+
+//                      Parte 2 de la clase
+
+/* #include <iostream>
+using namespace std;
+
+int main() {
+    cout << "Hola, EIY400" << endl;
+    return 0;
+}
+
+//Tipo de datos:    String (cadena de caracteres)   sharp(1 caracter)   in(variable numerica)
+//
+
+*/
+
+
+//                         Parte 3 de la clase
+
+/*
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string nombre="" ;
+    int edad;
+
+    cout << "Nombre: ";
+    getline(cin, nombre);
+
+    cout << "Edad: ";
+    cin >> edad;
+
+    cout << "Hola, " << nombre << ". Tienes " << edad << " anios." << endl;
+    return 0;
+}
+
+*/
+
+//                       Parte 4 de la clase
+
+/*
+
+int main() {
+    string carrera;
+    int carnet;
+    cout << "Carnet: ";
+    cin >> carnet;
+    cout << "Carrera: ";
+    getline(cin, carrera);
+    cout << carrera << endl;
+    return 0;
+}
+
+*/
+
+
+//               Sesion 01 E
+
+
+#include <iostream>
+#include <string>
+// #include <locale.h> esto es por si quisieramos ponerle tildes al texto
+using namespace std;
+
+int main() {
+    string nombreCompleto;
+    string carrera;
+    int carnet;
+
+    cout << "Nombre_completo: ";
+    //cin >> nombreCompleto;
+    // getline(cin, nombre); es necesario puesto que cin no acepta espacios
+    getline(cin, nombreCompleto);
+
+
+
+    cout << "Carrera: ";
+    //cin >> carrera;
+    getline(cin, carrera);
+
+
+    cout << "Carnet: ";
+    cin >> carnet;
+
+    cout << "Hola" << nombreCompleto << ", estudias " << carrera << " y su carnet es " << carnet << endl;
+    return 0;
+}
+
+//COMPLETO
